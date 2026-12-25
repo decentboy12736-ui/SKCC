@@ -178,7 +178,7 @@ section{padding:84px 0 8px;scroll-margin-top:84px}
 .people-grid{grid-template-columns:1fr 1fr}
 .person{border-radius:26px;overflow:hidden;background:linear-gradient(165deg,var(--panel2),var(--panel));
   border:1px solid var(--line);box-shadow:var(--shadow);transform-style:preserve-3d}
-.photo-spot{position:relative;aspect-ratio:16/10;display:grid;place-items:center;overflow:hidden;
+.photo-spot{position:relative;aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden;
   background:
     radial-gradient(420px 240px at 50% 0%,rgba(0,217,154,.28),transparent 65%),
     linear-gradient(150deg,#0d2a42,#071a2c 70%)}
@@ -186,7 +186,7 @@ section{padding:84px 0 8px;scroll-margin-top:84px}
     radial-gradient(420px 240px at 50% 0%,rgba(45,212,255,.3),transparent 65%),
     linear-gradient(150deg,#122a4d,#071a2c 70%)}
 .photo-spot::after{content:"";position:absolute;inset:14px;border:2px dashed rgba(255,255,255,.3);border-radius:18px;pointer-events:none}
-.photo-spot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
+.photo-spot img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;background:#071a2c;display:none}
 .photo-spot.has-photo img{display:block}
 .photo-spot.has-photo .monogram,.photo-spot.has-photo .photo-label{display:none}
 .monogram{width:118px;height:118px;border-radius:50%;display:grid;place-items:center;position:relative;z-index:1;
@@ -528,46 +528,28 @@ footer{margin-top:96px;border-top:1px solid var(--line);background:rgba(0,0,0,.2
       <div class="sec-head reveal">
         <span class="eyebrow">Meet the People</span>
         <h2>Shop owner &amp; <span class="grad">website developer</span></h2>
-        <p>The faces behind SKCC. Real photos will be placed in these frames — tap “Add photo” to preview a picture in the frame right now.</p>
+        <p>Meet the people behind SKCC — shop owner Shahsaud Khan and website developer Kashan Akhtar.</p>
       </div>
       <div class="grid people-grid">
         <article class="person tilt reveal">
-          <div class="photo-spot" id="ownerSpot">
-            <img id="ownerImg" alt="Shop owner Shahsaud Khan">
-            <div class="monogram" aria-hidden="true">SSK</div>
-            <div class="photo-label">Shop Owner Photo</div>
+          <div class="photo-spot has-photo" id="ownerSpot">
+            <img src="owner-shahsaud-khan.jpg" alt="Shahsaud Khan, owner of SKCC" loading="lazy" decoding="async">
           </div>
           <div class="person-body">
             <span class="role">Shop Owner</span>
             <h3>Shahsaud Khan</h3>
             <p>Owner of SKCC. Shahsaud Khan looks after mobile repairing, accessories and customer service at the shop — visit the counter and he will guide you himself.</p>
-            <div class="photo-actions">
-              <label class="btn btn-primary btn-small file-label">
-                <input type="file" accept="image/*" data-target="ownerSpot" data-img="ownerImg" aria-label="Add shop owner photo">
-                Add Owner Photo
-              </label>
-              <small>Preview only in this tab. Send the real photo to add it to the website permanently.</small>
-            </div>
           </div>
         </article>
 
         <article class="person tilt reveal">
-          <div class="photo-spot dev" id="devSpot">
-            <img id="devImg" alt="Website developer Kashan Akhtar">
-            <div class="monogram" aria-hidden="true">D</div>
-            <div class="photo-label">Developer Photo</div>
+          <div class="photo-spot dev has-photo" id="devSpot">
+            <img src="developer-kashan-akhtar.jpg" alt="Kashan Akhtar, website developer for SKCC" loading="lazy" decoding="async">
           </div>
           <div class="person-body">
             <span class="role">Website Developer</span>
             <h3>Kashan Akhtar</h3>
             <p>Developer of this SKCC website. Kashan Akhtar designed and built this premium digital experience so customers can see every service before visiting.</p>
-            <div class="photo-actions">
-              <label class="btn btn-ghost btn-small file-label">
-                <input type="file" accept="image/*" data-target="devSpot" data-img="devImg" aria-label="Add developer photo">
-                Add Developer Photo
-              </label>
-              <small>Preview only in this tab. Send the real photo to add it to the website permanently.</small>
-            </div>
           </div>
         </article>
       </div>
@@ -651,7 +633,7 @@ footer{margin-top:96px;border-top:1px solid var(--line);background:rgba(0,0,0,.2
   <section id="location">
     <div class="wrap">
       <div class="sec-head reveal"><span class="eyebrow">Find SKCC</span><h2>Visit us in <span class="grad">Gumbat, Mardan</span></h2><p>Opposite Irsal Keryana Shop, in front of Gumbat Shah Baba, Gumbat, Mardan, Pakistan.</p></div>
-      <div class="contact-card reveal" style="text-align:center"><a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=SKCC%20Shahsaud%20Khan%20Mobile%20Zone%20Gumbat%20Mardan" target="_blank" rel="noopener">Get Directions on Google Maps</a></div>
+      <div class="contact-card reveal" style="text-align:center"><a class="btn btn-primary" href="https://maps.app.goo.gl/Wc9mRFX5CLdPL6p97?g_st=awb" target="_blank" rel="noopener">Get Directions on Google Maps</a></div>
     </div>
   </section>
 </main>
